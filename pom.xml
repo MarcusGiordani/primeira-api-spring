@@ -45,6 +45,12 @@
     </dependencies>
 
     <build>
+        <sourceDirectory>MARCUS_VINICIUS_GIORDANI_DE_SANT_ANNA/src/main/java</sourceDirectory>
+        <resources>
+            <resource>
+                <directory>MARCUS_VINICIUS_GIORDANI_DE_SANT_ANNA/src/main/resources</directory>
+            </resource>
+        </resources>
         <plugins>
             <plugin>
                 <groupId>org.springframework.boot</groupId>

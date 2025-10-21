@@ -1,4 +1,4 @@
-package com.exemplo.projetoapi;
+    package com.exemplo.projetoapi;
 
-public record AlunoDTO(long matricula, String nome) {
-}
+    public record AlunoDTO(long matricula, String nome) {
+    }
